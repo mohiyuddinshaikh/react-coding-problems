@@ -1,7 +1,11 @@
-import "./App.css";
+import Accordion from "./components/Accordion";
 
 function App() {
-  return <div className="flex flex-col gap-2">Solution goes here</div>;
+  return (
+    <div className="flex flex-col gap-2">
+      <Accordion />
+    </div>
+  );
 }
 
 export default App;
