@@ -1,0 +1,35 @@
+.select-input {
+}
+
+ul {
+  background-color: lightgrey;
+  width: 100%;
+  border-radius: 10px;
+}
+
+li {
+  border-bottom: 1px solid black;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+li:hover {
+  background-color: #c0c0c0;
+}
+
+.input-wrapper {
+  display: flex;
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.chip {
+  border-radius: 10px;
+  background-color: lightcyan;
+  width: 50px;
+  overflow: hidden;
+  padding-left: 2px;
+  padding-right: 2px;
+  display: flex;
+  flex-wrap: nowrap;
+}
