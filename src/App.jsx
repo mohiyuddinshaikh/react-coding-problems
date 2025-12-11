@@ -1,7 +1,12 @@
 import "./App.css";
+import CShape from "./components/CShape";
 
 function App() {
-  return <div className="flex flex-col gap-2">Solution goes here</div>;
+  return (
+    <div className="flex flex-col gap-2">
+      <CShape />
+    </div>
+  );
 }
 
 export default App;
